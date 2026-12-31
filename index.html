@@ -113,7 +113,7 @@ if(!calm)setInterval(()=>{if(document.hidden)return;const s=document.createEleme
 let tm,plays;const v=$('#dino'),shut=()=>{clearTimeout(tm);v.pause();$('#pop').hidden=true};$('#pop').onclick=shut;
 v.onended=()=>{if(++plays<3)v.play();else shut()};
 $('#hug').onclick=()=>{$('#pop').hidden=false;plays=0;v.currentTime=0;v.play().catch(()=>{});clearTimeout(tm);tm=setTimeout(shut,5000);for(let i=0;i<5;i++)setTimeout(()=>fx(['🤗','💗','🌸','🎀','🧸','🎆'],Math.random()*innerWidth,innerHeight*(.3+Math.random()*.4),20,320),i*250)};
-const open=new Date(2027,0,1).getTime();function gate(){const s=Math.ceil((open-Date.now())/1000),lock=s>0&&location.hash!=='#intip';$('#lock').hidden=!lock;if(!lock)return clearInterval(gt);$('#left').textContent='Kebuka jam 12 malam, '+Math.floor(s/3600)+' jam '+Math.floor(s%3600/60)+' menit '+s%60+' detik lagi'}
+const open=Date.parse('2027-01-01T00:00:00+07:00');function gate(){const s=Math.ceil((open-Date.now())/1000),lock=s>0&&location.hash!=='#intip';$('#lock').hidden=!lock;if(!lock)return clearInterval(gt);$('#left').textContent='Kebuka jam 12 malam WIB, '+Math.floor(s/3600)+' jam '+Math.floor(s%3600/60)+' menit '+s%60+' detik lagi'}
 const gt=setInterval(gate,1000);gate();
 $('#lock').onclick=()=>{const n=$('#ngeyel');n.textContent='';void n.offsetWidth;n.textContent='Ishh belum bisa di buka, ngeyel yaa kamu kayak Roy Suryo 😤'};
 addEventListener('click',e=>{if(e.clientX||e.clientY)fx(['💗'],e.clientX-8,e.clientY-12,5,90)});
