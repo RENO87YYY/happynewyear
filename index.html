@@ -1,0 +1,123 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year Sayang</title>
+<meta name="claude:search" content="Web kado tahun baru bergaya scrapbook toko kue pink cokelat. Ada surat dalam amplop, kue harapan, foto polaroid yang bisa dibalik, dan kupon cinta.">
+<link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f9dcd8;--paper:#fff8f2;--pink:#f4bfc4;--choco:#8a6461;--ink:#6b4644;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#3b2b2d;--paper:#4a373a;--pink:#a96d77;--choco:#c79b95;--ink:#ffe9e4;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;padding:12px;font:17px/1.6 Itim,cursive;color:var(--ink);background:var(--bg) repeating-linear-gradient(90deg,transparent 0 26px,#d8828222 26px 32px)}
+main{max-width:520px;margin:auto;background:var(--paper);border:5px solid var(--choco);border-radius:22px;overflow:hidden}
+.awning{height:34px;background:repeating-linear-gradient(90deg,var(--pink) 0 26px,var(--paper) 26px 52px);-webkit-mask:radial-gradient(13px at 50% 0,#000 98%,#0000) 0 100%/26px 13px repeat-x,linear-gradient(#000 0 0) top/100% 22px no-repeat}
+h1{font-size:30px;text-align:center;margin:8px}h2{margin:0 0 10px;text-align:center;border-bottom:2px dashed var(--pink)}
+button{font:inherit;color:inherit;cursor:pointer;border:2px solid var(--choco);border-radius:16px;background:var(--paper);padding:8px 12px}
+button:focus-visible{outline:3px solid var(--ink)}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:8px;border-block:6px dotted var(--pink)}
+nav button{font-size:13px;padding:6px 2px}nav button[aria-current=true]{background:var(--pink)}
+section{display:none;padding:16px}section.on{display:block}
+.sign{display:block;margin:auto;font-size:21px;background:var(--pink);transform:rotate(-2deg);min-height:64px;width:90%}
+.days{text-align:center}.days b{display:block;font-size:64px;line-height:1.1}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}.duo img,.card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.env{display:block;width:100%;height:170px;font-size:20px;background:linear-gradient(160deg,transparent 49.5%,var(--pink) 50%) left/50% 100% no-repeat,linear-gradient(200deg,transparent 49.5%,var(--pink) 50%) right/50% 100% no-repeat;padding-top:90px}
+#letter{display:none}#letter.on{display:block;animation:up 1.4s ease}@keyframes up{from{opacity:0;transform:translateY(60px)}}
+.cake{max-width:340px;margin:auto;text-align:center}.top{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}.top button{border-radius:50%;width:54px;height:54px;font-size:25px;padding:0}.top button.on{background:var(--pink)}
+.tier{height:46px;background:var(--pink);border-radius:18px 18px 4px 4px;border-top:12px solid var(--choco);margin-top:6px}
+#wish{min-height:110px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{border:0;padding:0;background:none;perspective:700px;aspect-ratio:3/3.6}.card span{display:block;position:relative;height:100%;transition:transform .6s;transform-style:preserve-3d}.card.on span{transform:rotateY(180deg)}
+.card i{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff;color:#6b4644;padding:8px;font-style:normal;box-shadow:0 3px 0 var(--choco)}.card i+i{transform:rotateY(180deg);display:grid;place-content:center}
+.kupon{display:block;width:100%;text-align:left;margin-bottom:10px;border-style:dashed}.kupon.on{opacity:.55}.kupon.on:after{content:" ✔ sudah dipakai";display:block}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.85)}}
+@keyframes swing{50%{transform:rotate(3deg) scale(1.03)}}
+@keyframes bob{50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes beat{50%{transform:scale(1.07)}}
+@keyframes flick{50%{transform:scale(.8,1.2) rotate(7deg)}}
+@keyframes slide{to{background-position:52px 0}}
+@keyframes stamp{from{transform:scale(1.25) rotate(-4deg)}}
+.awning{animation:slide 4s linear infinite}h1{animation:beat 2.4s ease-in-out infinite}
+section.on>*,.grid .card{animation:pop .6s backwards}section.on>:nth-child(2){animation-delay:.12s}section.on>:nth-child(3){animation-delay:.24s}
+nav button[aria-current=true]{animation:pop .4s}
+section.on>.sign{animation:swing 2.5s ease-in-out infinite}
+.duo img{animation:bob 3s ease-in-out infinite}.duo img+img{animation-delay:-1.5s}
+section.on>.env{animation:beat 1.4s ease-in-out infinite}section.on>.env.open{animation:pop .7s reverse forwards}
+#letter.on p{animation:pop .8s backwards}#letter p:nth-child(2){animation-delay:.6s}#letter p:nth-child(3){animation-delay:1.2s}#letter p:nth-child(4){animation-delay:1.8s}#letter p:nth-child(5){animation-delay:2.4s}
+.grid .card:nth-child(even){animation-delay:.15s}.kupon.on{animation:stamp .35s}
+.candles{display:flex;justify-content:center;align-items:flex-end;gap:6px}
+.candles button{width:38px;height:96px;padding:0;border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;animation:bob 2.6s ease-in-out infinite}
+.candles button:nth-child(even){animation-delay:-1.3s}
+.candles i{font-style:normal;font-size:26px;opacity:.2;filter:grayscale(1)}
+.candles .on i{opacity:1;filter:drop-shadow(0 0 10px #ffb347);animation:flick .5s ease-in-out infinite}
+.candles b{width:14px;height:48px;border-radius:5px;border:2px solid var(--choco);background:repeating-linear-gradient(45deg,var(--pink) 0 6px,#fff 6px 12px)}
+#wish.card-in{animation:pop .55s cubic-bezier(.3,1.6,.5,1)}#wish{border:3px dashed var(--pink);border-radius:18px;padding:14px}
+#blow{display:block;margin:auto;background:var(--pink)}#blow[hidden]{display:none}
+.fx{position:fixed;pointer-events:none;z-index:9}
+body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23fff' opacity='.75'%3E%3Ccircle cx='30' cy='18' r='9'/%3E%3Ccircle cx='42' cy='27' r='9'/%3E%3Ccircle cx='37' cy='41' r='9'/%3E%3Ccircle cx='23' cy='41' r='9'/%3E%3Ccircle cx='18' cy='27' r='9'/%3E%3C/g%3E%3Ccircle cx='30' cy='31' r='7' fill='%23f7c85c'/%3E%3Cpath d='M88 98c-16-10-12-22-4-22 3 0 4 3 4 3s1-3 4-3c8 0 12 12-4 22z' fill='%23ee8fa0' opacity='.6'/%3E%3C/svg%3E")}
+.garland{display:flex;justify-content:space-around;font-size:30px;padding:8px;border-top:6px dotted var(--pink)}.garland span{animation:swing 2s ease-in-out infinite}.garland span:nth-child(even){animation-delay:-1s}
+h1:before,h1:after{content:' 🌸'}
+.run{overflow:hidden;white-space:nowrap;background:var(--choco);color:var(--paper);border-radius:20px;margin-bottom:12px}.run span{display:inline-block;padding-left:100%;animation:run 12s linear infinite}@keyframes run{to{transform:translateX(-100%)}}
+.days{margin:14px 0;border:4px dotted var(--pink);border-radius:30px;padding:8px}.days b{font-size:88px;animation:beat 1s ease-in-out infinite}
+.duo img{border:6px solid #fff;border-radius:50% 50% 16px 16px;box-shadow:0 5px 0 var(--pink)}
+#hug{display:block;width:100%;margin-top:18px;background:var(--pink);font-size:20px;box-shadow:0 5px 0 var(--choco);animation:beat .9s ease-in-out infinite}
+.grid{gap:20px 12px;padding-top:8px}.card{position:relative;rotate:-3deg}.card:nth-child(even){rotate:3deg}
+.card i{border-radius:18px;border:3px dashed var(--pink);background:#fff8fa}
+.card i+i{background:#ffdbe2;font-size:19px;line-height:1.35;padding:14px;text-align:center}.card i+i:before{content:'🎀';font-size:30px}.card i+i:after{content:'🌷💗🌷'}
+.card:before{content:'';position:absolute;top:-8px;left:28%;width:44%;height:18px;background:repeating-linear-gradient(45deg,#f4a9b8cc 0 6px,#fbd3dacc 6px 12px);z-index:2}
+.card:after{content:'🌸';position:absolute;right:-6px;bottom:-8px;font-size:30px;z-index:2}.card:nth-child(3n):after{content:'🌼'}.card:nth-child(3n+2):after{content:'🧸'}
+#pop{position:fixed;inset:0;z-index:8;display:grid;place-content:center;background:#0008}#pop[hidden]{display:none}
+#pop>div{width:min(320px,85vw);background:var(--paper);border:5px solid var(--pink);border-radius:30px;text-align:center;padding:12px;animation:pop .5s}
+#pop video{width:100%;border-radius:20px;display:block}.arm{fill:none;stroke:#4fae7d;stroke-width:17;stroke-linecap:round;transform-origin:100px 130px;animation:squeeze 1s ease-in-out infinite}@keyframes squeeze{50%{transform:scale(.88)}}
+#lock{position:fixed;inset:0;z-index:10;display:grid;place-content:center;text-align:center;padding:24px;background:var(--bg)}#lock[hidden]{display:none}
+#lock>div{background:var(--paper);border:5px solid var(--choco);border-radius:26px;padding:20px;max-width:340px;animation:pop .6s}
+#x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px;width:48px;height:48px;padding:0;font-size:22px}#ngeyel:not(:empty){font-size:21px;animation:pop .4s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><div id="lock" hidden><button id="x" aria-label="Tutup">✕</button><div><p style="font-size:60px;margin:0">🔒</p><h2>Web belum dibuka</h2><p id="left"></p><p id="ngeyel" aria-live="polite"></p></div></div><main>
+<div class="awning"></div><h1>Happy New Year Sayang</h1>
+<nav></nav>
+<section class="on" data-n="🏠 home">
+<div class="run"><span>🎆 HAPPY NEW YEAR BEBEH 🌸 2027 bareng aku yaa 💗 sayang banget 🎀 HAPPY NEW YEAR BEBEH 🌸</span></div>
+<button class="sign" id="sign">Status: Open: only for bebeh 💗</button>
+<p class="days"><b id="d"></b>hari sejak chat pertama, 2 Desember 2026</p>
+<div class="duo"><img src="p7.jpg" alt="Bebeh dengan buket bunga"><img src="p9.jpg" alt="Aku pakai baju dino"></div>
+<button id="hug">🤗 PENCET BUAT PELUK BEBEH 🤗</button>
+</section>
+<section data-n="💌 surat"><h2>Surat buat bebeh</h2>
+<button class="env" id="env">Pencet buat buka 💌</button>
+<div id="letter">
+<p>Hai bebeh, makasih yaa udah nemenin aku di tahun 2026 ini, walau secara harfiah masih 1 bulan, bahkan kurang, tapi kan udah ganti tahun, hehehe.</p>
+<p>Makasih yaa bebeh udah sabar menghadapi aku, udah mau nenenin aku, eh maksudnya nemenin aku, gak ngerti, tapi entah kenapa ini jadi deep banget, padahal sebelumnya aku berharap yang penting ada temen ngobrol, eh ternyata malah jadi sayang banget gini.</p>
+<p>Bebeh tau gak apa yang bikin aku yakin sama bebeh? waktu bebeh mulai bisa cerita apa yang sebenernya bebeh rasain, di situ aku juga mulai bisa jujur soal apa yang aku hadapin dan rasain, apalagi waktu bebeh bener-bener dengerin cerita aku dan peduli sama aku.</p>
+<p>Apa yang aku lakuin, selalu aku lakukan yang terbaik kalau buat bebeh, ayo kita pertahankan ini selama mungkin yaa bebeh.</p>
+<p>Selamat tahun baru, semoga di 2027 bebeh sukses, dan apa yang diinginkan terwujud.</p></div></section>
+<section data-n="🎂 harapan"><h2>Kue harapan kita</h2>
+<div class="cake"><div class="candles" id="top"></div><div class="tier"></div><div class="tier"></div></div>
+<p class="days" id="count">0 dari 7 lilin nyala</p>
+<p id="wish" aria-live="polite">Nyalain lilinnya satu-satu yaa, tiap lilin ada harapannya.</p>
+<button id="blow" hidden>🌬️ Tiup lilinnya bareng</button></section>
+<section data-n="📷 foto"><h2>Kita berdua</h2><p>Pencet fotonya buat dibalik.</p><div class="grid" id="grid"></div></section>
+<section data-n="🎟️ kupon"><h2>Kupon cinta</h2><div id="kup"></div></section>
+<div id="pop" hidden role="dialog" aria-label="Dino meluk bebeh"><div><video id="dino" src="dino-baby.mp4" muted playsinline preload="auto"></video><p>Dino peluk bebeh erat-erat 🤗💗</p></div></div>
+<div class="garland" aria-hidden="true"><span>🌷</span><span>🌸</span><span>🌼</span><span>🌺</span><span>🌸</span><span>🌼</span><span>🌷</span></div>
+</main>
+<script>
+const $=s=>document.querySelector(s),el=(p,c,h)=>{const b=document.createElement('button');b.className=c;b.innerHTML=h;$(p).append(b);return b};
+document.querySelectorAll('section').forEach((s,i)=>{const[a,t]=s.dataset.n.split(' '),b=el('nav','',a+'<br>'+t);b.setAttribute('aria-current',!i);b.onclick=()=>{document.querySelectorAll('section').forEach(x=>x.classList.toggle('on',x==s));document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-current',x==b))}});
+const now=new Date();$('#d').textContent=Math.max(0,Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2026,11,2))/864e5));
+const st=['Open: only for bebeh 💗','Lagi kangen bebeh','Stok sayang: gak akan habis','Antrian pelukan: bebeh nomor 1','Tutup buat yang lain, buka buat bebeh'];let k=0;$('#sign').onclick=e=>e.target.textContent='Status: '+st[++k%st.length];
+$('#env').onclick=e=>{const b=e.currentTarget,r=b.getBoundingClientRect();b.classList.add('open');setTimeout(()=>{b.style.display='none';$('#letter').className='on'},calm?0:700);setTimeout(()=>fx(['💌','💗','✨'],r.x+r.width/2,r.y+60,26,320),0)};
+const W=['Aku harap semoga kita makin sayang satu sama lain yaa.','Aku harap apa pun masalah yang akan datang nanti, bisa kita lewatin dengan mulus bagaikan pantat bayi umur 7 bulan.','Aku harap apa yang kita bangun ini bisa bertahan lama, lebih lama dari rezim soeharto.','Aku harap bebeh juga bener-bener bisa lepas dari apa pun masalah yang sedang bebeh hadapin.','Aku harap bebeh sehat selalu, sukses, tidak sakit-sakit, lancaar kuliahnya, lancar semuanya, dan yang penting bebeh semakin di depan.','Aku harap kita tetep bisa saling cerita dan jujur soal apa yang dirasain, yang seneng maupun yang berat.','Aku harap kita gak pernah selek dan jangan sampai pisah, kayak kinan dan nazmi. Kalau mereka gak ada kiri tanpa kanan, gak ada nazmi tanpa kinan, kalau kita gak ada bakso tanpa kuahnya, gak ada reno tanpa anisha.'];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fx(set,x,y,n,spread){if(calm)return;for(let i=0;i<n;i++){const s=document.createElement('span');s.className='fx';s.textContent=set[i%set.length];s.style.left=x+'px';s.style.top=y+'px';document.body.append(s);const dx=(Math.random()-.5)*spread,dy=(Math.random()-.7)*spread;s.animate([{transform:'translate(0,0) scale(.5)',opacity:1},{transform:`translate(${dx}px,${dy}px) scale(1.4) rotate(${dx}deg)`,opacity:1,offset:.6},{transform:`translate(${dx*1.2}px,${dy+160}px)`,opacity:0}],{duration:900+Math.random()*900,easing:'ease-out'}).onfinish=()=>s.remove()}}
+function say(t){const w=$('#wish');w.textContent=t;w.classList.remove('card-in');void w.offsetWidth;w.classList.add('card-in')}
+const seen=new Set;W.forEach((t,i)=>{const b=el('#top','','<i>🔥</i><b></b>');b.setAttribute('aria-label','Harapan '+(i+1));b.onclick=()=>{b.className='on';seen.add(i);say(t);const r=b.getBoundingClientRect();fx(['✨','💗'],r.x+8,r.y,12,160);$('#count').textContent=seen.size+' dari 7 lilin nyala';if(seen.size==7)$('#blow').hidden=false}});
+$('#blow').onclick=e=>{e.target.hidden=true;document.querySelectorAll('.candles button').forEach((b,i)=>setTimeout(()=>b.className='',i*150));seen.clear();setTimeout(()=>{say('🎉 Aamiin! Semoga semua harapan kita terkabul. Happy new year sayang 💗');$('#count').textContent='Harapannya udah terbang ✨';for(let i=0;i<6;i++)setTimeout(()=>fx(['🎉','💗','✨','🌸','🎈'],Math.random()*innerWidth,innerHeight*(.2+Math.random()*.4),22,300),i*350)},1100)};
+if(!calm)setInterval(()=>{if(document.hidden)return;const s=document.createElement('span');s.className='fx';s.textContent=['💗','🌸','✨','🤍'][Math.random()*4|0];s.style.left=Math.random()*92+'vw';s.style.top='100vh';document.body.append(s);s.animate([{transform:'none',opacity:.9},{transform:`translate(${Math.random()*80-40}px,-105vh) rotate(180deg)`,opacity:0}],7000).onfinish=()=>s.remove()},600);
+let tm,plays;const v=$('#dino'),shut=()=>{clearTimeout(tm);v.pause();$('#pop').hidden=true};$('#pop').onclick=shut;
+v.onended=()=>{if(++plays<3)v.play();else shut()};
+$('#hug').onclick=()=>{$('#pop').hidden=false;plays=0;v.currentTime=0;v.play().catch(()=>{});clearTimeout(tm);tm=setTimeout(shut,5000);for(let i=0;i<5;i++)setTimeout(()=>fx(['🤗','💗','🌸','🎀','🧸','🎆'],Math.random()*innerWidth,innerHeight*(.3+Math.random()*.4),20,320),i*250)};
+const open=new Date(2027,0,1).getTime();function gate(){const s=Math.ceil((open-Date.now())/1000),lock=s>0&&location.hash!=='#intip';$('#lock').hidden=!lock;if(!lock)return clearInterval(gt);$('#left').textContent='Kebuka jam 12 malam, '+Math.floor(s/3600)+' jam '+Math.floor(s%3600/60)+' menit '+s%60+' detik lagi'}
+const gt=setInterval(gate,1000);gate();
+$('#lock').onclick=()=>{const n=$('#ngeyel');n.textContent='';void n.offsetWidth;n.textContent='Ishh belum bisa di buka, ngeyel yaa kamu kayak Roy Suryo 😤'};
+addEventListener('click',e=>{if(e.clientX||e.clientY)fx(['💗'],e.clientX-8,e.clientY-12,5,90)});
+['bebeh dengan sensor jepang nya','bebeh PIMBEMNESIA','wowww you look gourgeous anywhere','wow ada ratu limbuk yang real','melet capiiii','ini mau tium aku ya???','bunga kesayanagan bebehh','ada aku lagi marah','dino siap menamani kapan itu','jadi yakuza dulu','izin serius dulu kerja bos.'].forEach((c,i)=>{const b=el('#grid','card',`<span><i><img src="p${i+1}.jpg" alt="${c}" loading="lazy"></i><i>${c}</i></span>`);b.onclick=()=>b.classList.toggle('on')});
+let used=[];try{used=JSON.parse(localStorage.getItem('kupon'))||[]}catch(e){}
+['🫶 Ditemenin seharian, dari pagi sampai pagi lagi','🍜 Jajan online: aku pesenin makanan ke tempat kamu, kamu yang pilih','🎤 Konser pribadi: aku nyanyiin satu lagu request kamu. Kalau fals tetap sah, kalau fals banget panggil Iwan','💌 Surat cinta: tulisan tangan, difoto atau dikirim beneran','🗯️ Curhat tanpa disela: bebas ngomel 30 menit, aku cuma boleh dengerin dan belain','✅ Yes day: apapun yang bebeh bilang, pasti aku iyain'].forEach((t,i)=>{const b=el('#kup','kupon'+(used[i]?' on':''),t);b.onclick=()=>{used[i]=b.classList.toggle('on');try{localStorage.setItem('kupon',JSON.stringify(used))}catch(e){}}});
+</script></body></html>
